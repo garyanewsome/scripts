@@ -1,0 +1,12 @@
+{
+  "name": "jwt-signer",
+  "version": "1.0.0",
+  "description": "A basic script to sign JWTs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2"
+  }
+}
